@@ -22,14 +22,14 @@ RELACIONES
 
 La clase principal es "serie"
 
-relación entre Serie y episodio => agregación 
-relación entre serie y director => agregación
-relación entre serie y actor => agregación 
-relación entre serie y categoría => agregación 
-relación entre serie y plataforma => composición y agregación en ambos sentidos  
-relación entre plataforma y plan => agregación
-relación entre actor y episodio => composición
-relación entre director y episodio => composición
+relación entre Serie y episodio => agregación                                            
+relación entre serie y director => agregación                                                          
+relación entre serie y actor => agregación                                                           
+relación entre serie y categoría => agregación                                                                
+relación entre serie y plataforma => composición y agregación en ambos sentidos                                                 
+relación entre plataforma y plan => agregación                                                            
+relación entre actor y episodio => composición                                                   
+relación entre director y episodio => composición                                                   
 
 
 
